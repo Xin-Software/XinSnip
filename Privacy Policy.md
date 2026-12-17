@@ -11,7 +11,7 @@ This privacy policy outlines how Xin Snip collects, uses, and protects any infor
 ## Data Storage:
 - Xin Snip stores user-generated data in the form of "snips" on the application.
 - This data is stored locally on the user’s device and is not transmitted to external servers.
-- We do not collect any personal information beyond the tasks themselves.
+- We do not collect any personal information beyond the snips themselves.
 
 ## Permissions:
 - Xin Snip requests only the necessary permissions to function.
